@@ -25,4 +25,4 @@ cname:
   - name: "admin-new"
     shutter: false
   - name: "new"
-    shutter: true
+    shutter: false
