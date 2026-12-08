@@ -455,27 +455,57 @@ cname:
   - name: s2._domainkey
     ttl: 600
     record: s2.domainkey.u10165397.wl148.sendgrid.net
-  - name: _dnsauth.api.dev
+  - name: _dnsauth.login.prp
     ttl: 600
-    record: _73t5qtm607hh8c7pw0e1kf5s788dwkm.dcv.digicert.com.
-  - name: _dnsauth.www.api.dev
+    record: _z1seuk5q43cye289qvnf60fngf2lbmo.dcv.digicert.com.
+  - name: _dnsauth.identity-gateway.prp
     ttl: 600
-    record: _73t5qtm607hh8c7pw0e1kf5s788dwkm.dcv.digicert.com.
-  - name: _dnsauth.apigw.dev
+    record: _z1seuk5q43cye289qvnf60fngf2lbmo.dcv.digicert.com.
+  - name: _dnsauth.manage-users.prp
     ttl: 600
-    record: _xjgzbjxinz9n9uslri51wjdd7ewyxbu.dcv.digicert.com.
-  - name: _dnsauth.www.apigw.dev
+    record: _z1seuk5q43cye289qvnf60fngf2lbmo.dcv.digicert.com.
+  - name: _dnsauth.my-services.prp
     ttl: 600
-    record: _xjgzbjxinz9n9uslri51wjdd7ewyxbu.dcv.digicert.com.
-  - name: _dnsauth.apigw.sit
+    record: _z1seuk5q43cye289qvnf60fngf2lbmo.dcv.digicert.com.
+  - name: _dnsauth.token.prp
     ttl: 600
-    record: _4yrjeauhq8wea8m9miopu0rplszhmas.dcv.digicert.com.
-  - name: _dnsauth.www.apigw.sit
+    record: _z1seuk5q43cye289qvnf60fngf2lbmo.dcv.digicert.com.
+  - name: _dnsauth.apigw.prp
     ttl: 600
-    record: _4yrjeauhq8wea8m9miopu0rplszhmas.dcv.digicert.com.
-  - name: _dnsauth.prosecuting.dev07
+    record: _qm1hi5l8h0l72sd5ob7u4w2iz4ecfgk.dcv.digicert.com.
+  - name: _dnsauth.www.apigw.prp
     ttl: 600
-    record: _xie4ve96u13u5jsz2hbq4p64hizlwmb.dcv.digicert.com.
-  - name: _dnsauth.www.prosecuting.dev07
+    record: _qm1hi5l8h0l72sd5ob7u4w2iz4ecfgk.dcv.digicert.com.
+  - name: _dnsauth.peach.dev
     ttl: 600
-    record: _xie4ve96u13u5jsz2hbq4p64hizlwmb.dcv.digicert.com.
+    record: _17nxt8n79c0hld38z2iaxoinkhxrqom.dcv.digicert.com.
+  - name: _dnsauth.www.peach.dev
+    ttl: 600
+    record: _17nxt8n79c0hld38z2iaxoinkhxrqom.dcv.digicert.com.
+  - name: _dnsauth.login.test
+    ttl: 600
+    record: _dfnoayryqs70ilpnt6z1bc832ft1y0f.dcv.digicert.com.
+  - name: _dnsauth.email-client.test
+    ttl: 600
+    record: _dfnoayryqs70ilpnt6z1bc832ft1y0f.dcv.digicert.com.
+  - name: _dnsauth.identity-gateway.test
+    ttl: 600
+    record: _dfnoayryqs70ilpnt6z1bc832ft1y0f.dcv.digicert.com.
+  - name: _dnsauth.manage-users.test
+    ttl: 600
+    record: _dfnoayryqs70ilpnt6z1bc832ft1y0f.dcv.digicert.com.
+  - name: _dnsauth.my-services.test
+    ttl: 600
+    record: _dfnoayryqs70ilpnt6z1bc832ft1y0f.dcv.digicert.com.
+  - name: _dnsauth.prosecuting-stub-idam.test
+    ttl: 600
+    record: _dfnoayryqs70ilpnt6z1bc832ft1y0f.dcv.digicert.com.
+  - name: _dnsauth.rota-stub-idam.test
+    ttl: 600
+    record: _dfnoayryqs70ilpnt6z1bc832ft1y0f.dcv.digicert.com.
+  - name: _dnsauth.token.test
+    ttl: 600
+    record: _dfnoayryqs70ilpnt6z1bc832ft1y0f.dcv.digicert.com.
+  - name: _dnsauth.cath-stub-idam.test
+    ttl: 600
+    record: _dfnoayryqs70ilpnt6z1bc832ft1y0f.dcv.digicert.com.
