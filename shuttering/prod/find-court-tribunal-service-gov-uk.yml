@@ -19,10 +19,8 @@ A: []
 
 cname:
   - name: "www"
-    shutter: true
+    shutter: false
   - name: "admin"
     shutter: false
   - name: "admin-legacy"
     shutter: false
-  - name: "new"
-    shutter: true
