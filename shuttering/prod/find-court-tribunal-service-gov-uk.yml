@@ -21,7 +21,7 @@ cname:
   - name: "www"
     shutter: false
   - name: "admin"
-    shutter: true
+    shutter: false
   - name: "admin-legacy"
     shutter: false
   - name: "new"
