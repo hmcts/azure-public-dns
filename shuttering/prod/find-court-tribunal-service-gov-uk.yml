@@ -25,4 +25,4 @@ cname:
   - name: "admin-legacy"
     shutter: false
   - name: "new"
-    shutter: false
+    shutter: true
