@@ -50,6 +50,16 @@ txt:
   - name: "asuid.judicialtranscribe"
     ttl: 300
     record: [ "bc930a1032c3e9b818c7284ad83c6cc906d84acdd6b71802d66d14cc5bcbb2a0" ]
+  - name: "_dnsauth.csds-passive"
+    ttl: 3600
+    record:
+      - "_lqlnpli8z8a1cxyltpzfmd58sxd1w2b"
+      - "_q3wbbu7rj11m1dyzprj4fnj6xf3us61"
+  - name: "_dnsauth.csds"
+    ttl: 3600
+    record:
+      - "_u7o0jfs5t30fv396ea7ve8qh2aaa9um"
+      - "_kobr8zfo0s9n9xnwawfjlz4t9ynmp2w"
 
 srv: []
 

@@ -242,6 +242,16 @@ txt:
     ttl: 3600
     record:
       - "n3zyn06dl4jk9flktv4d018rxhrrjfm7"
+  - name: "_dnsauth.manage-payments"
+    ttl: 3600
+    record:
+      - "_1pcv388gys3e0yyn289c91u2cvwweo2"
+      - "_y62vut573mm5ss8rmalafh2iryj2f0s"
+  - name: "_dnsauth.www.manage-payments"
+    ttl: 3600
+    record:
+      - "_47pod85bpajvxubymafy77lvak05oit"
+      - "_gt9xh3oosvku2zb9mxj9pbofaofi5cf"
 
 cname:
   - name: "_dnsauth"
