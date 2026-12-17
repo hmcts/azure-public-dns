@@ -4,7 +4,12 @@ ns: []
 
 mx: []
 
-txt: []
+txt:
+  - name: "_dnsauth"
+    ttl: 3600
+    record:
+      - "_6uv2osgm3m09btep5v1t1v1yzpj5pxs"
+      - "_x7r4c8ygho4z892e0pfsi6viskr7c34"
 
 srv: []
 

@@ -252,6 +252,11 @@ txt:
     record:
       - "_47pod85bpajvxubymafy77lvak05oit"
       - "_gt9xh3oosvku2zb9mxj9pbofaofi5cf"
+  - name: "_dnsauth.pre-portal"
+    ttl: 3600
+    record:
+      - "_8vajv8wzyqnbjubygfu9tymxpfa9pdg"
+      - "_sy3hrg2xw8v8xk1ime27gp0i01aye0z"
 
 cname:
   - name: "_dnsauth"
