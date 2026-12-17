@@ -2,7 +2,12 @@ zone_name: "courtfines.justice.gov.uk"
 
 mx: []
 
-txt: []
+txt:
+  - name: "_dnsauth"
+    ttl: 3600
+    record:
+      - "_xfnqj584yyn1pk9svu3ls6ammxdzgcw"
+      - "_nyd7ajile1qjci2fmx0rje5sgrqkt83"
 
 srv: []
 
