@@ -455,27 +455,3 @@ cname:
   - name: s2._domainkey
     ttl: 600
     record: s2.domainkey.u10165397.wl148.sendgrid.net
-  - name: _dnsauth.amp.prp
-    ttl: 600
-    record: _to1gl7i4cgpcsc8qqgaxng7suygpwgt.dcv.digicert.com.
-  - name: _dnsauth.www.amp.prp
-    ttl: 600
-    record: _to1gl7i4cgpcsc8qqgaxng7suygpwgt.dcv.digicert.com.
-  - name: _dnsauth.amp.dev
-    ttl: 600
-    record: _xt4w1khd3ntzk0bvfrj2vs9tfv0wyah.dcv.digicert.com.
-  - name: _dnsauth.www.amp.dev
-    ttl: 600
-    record: _xt4w1khd3ntzk0bvfrj2vs9tfv0wyah.dcv.digicert.com.
-  - name: _dnsauth.amp.sit
-    ttl: 600
-    record: _oyymkj6947obgm5i8w804e7v9ikh6ww.dcv.digicert.com.
-  - name: _dnsauth.www.amp.sit
-    ttl: 600
-    record: _oyymkj6947obgm5i8w804e7v9ikh6ww.dcv.digicert.com.
-  - name: _dnsauth.amp.nft
-    ttl: 600
-    record: _mhyics4n77y7yovhm6mqchy0fpo8sul.dcv.digicert.com.
-  - name: _dnsauth.www.amp.nft
-    ttl: 600
-    record: _mhyics4n77y7yovhm6mqchy0fpo8sul.dcv.digicert.com.

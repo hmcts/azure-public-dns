@@ -78,3 +78,5 @@ cname:
     shutter: false
   - name: "plumclassic2"
     shutter: false
+  - name: "amp-marketplace-web"
+    shutter: false
