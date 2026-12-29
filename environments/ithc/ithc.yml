@@ -446,15 +446,13 @@ cname:
     ttl: 300
     record: "sdshmcts-ithc-hjd8acedcyeygkgk.z01.azurefd.net"
   # Court and Tribunal Hearings
-  - name: "cath-web"
+  - name: "cath"
     ttl: 300
-    record: "sdshmcts-ithc-hjd8acedcyeygkgk.z01.azurefd.net"
-  - name: "afdverify.cath-web"
-    ttl: 300
-    record: "afdverify.sdshmcts-ithc-hjd8acedcyeygkgk.z01.azurefd.net"
-  - name: "sign-in.cath-web"
-    ttl: 300
-    record: "sdshmcts-ithc-hjd8acedcyeygkgk.z01.azurefd.net"
+    record: "hmcts-ithc-h2aabtenhae2aqda.z01.azurefd.net"
+    shutter: false
+  - name: "afdverify.cath"
+    ttl: 3600
+    record: "afdverify.hmcts-ithc-h2aabtenhae2aqda.z01.azurefd.net"
   - name: "afdverify.finrem-citizen-ui"
     ttl: 300
     record: "afdverify.hmcts-ithc-h2aabtenhae2aqda.z01.azurefd.net"
